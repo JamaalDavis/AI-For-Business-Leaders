@@ -1,0 +1,18 @@
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Office temporary files
+~$*.docx
+~$*.pptx
+~$*.xlsx
+
+# Editor and local environment files
+.vscode/
+.idea/
+*.swp
+*.tmp
+
+# Generated caches
+__pycache__/
+node_modules/
